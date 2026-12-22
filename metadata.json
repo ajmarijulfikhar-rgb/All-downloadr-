@@ -1,0 +1,6 @@
+{
+  "name": "Ajmeri Downloader",
+  "description": "Authorized media downloader v10.0.0 with batch queue, built-in Media3 player, URL analyzer, service health diagnostics, and context-aware AI support assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
